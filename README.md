@@ -20,6 +20,4 @@ CSS
 
 JavaScript
 
-play here
 
-Click here to play Star Catcher!
